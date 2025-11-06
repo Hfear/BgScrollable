@@ -1,0 +1,21 @@
+<resources>
+
+    <string name="app_name">ScrollableBgAs</string>
+    <string name="app_title">PC Backgrounds </string>
+
+    <string name="image_counter">Image %1$d of %2$d</string>
+    <string name="button_back">Back</string>
+    <string name="button_next">Next</string>
+
+    <string name="caption_city">city of the dead</string>
+    <string name="caption_train">sky train</string>
+    <string name="caption_crow">crow island</string>
+    <string name="caption_kitchen">iso kitchen</string>
+    <string name="caption_trees">green trees</string>
+    <string name="caption_cats">curious cats</string>
+    <string name="caption_duck">peaceful duck</string>
+    <string name="caption_enderman">enderman night</string>
+    <string name="caption_pier">ocean pier</string>
+    <string name="caption_rainbow">colorful rainbow</string>
+
+</resources>
